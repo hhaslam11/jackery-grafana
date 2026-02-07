@@ -1,0 +1,13 @@
+{
+  "jackery": {
+    "email": "your-jackery-account@email.com",
+    "password": "your-jackery-password"
+  },
+  "influxdb": {
+    "url": "http://localhost:8086",
+    "token": "your-influxdb-token",
+    "org": "your-org",
+    "bucket": "jackery"
+  },
+  "poll_interval_seconds": 60
+}
